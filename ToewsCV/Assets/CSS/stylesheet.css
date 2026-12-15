@@ -1,0 +1,268 @@
+
+/* ==========================================================================
+   SITE STYLES
+   ========================================================================== */
+ 
+ 
+/* --------------------------------------------------------------------------
+   Font utility classes
+   -------------------------------------------------------------------------- */
+ 
+.roboto {
+  font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 100;
+  font-style: normal;
+  font-variation-settings: "wdth" 100;
+}
+ 
+.lato-regular {
+  font-family: "Lato", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+ 
+.lato-bold {
+  font-family: "Lato", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+}
+ 
+.lato-black {
+  font-family: "Lato", sans-serif;
+  font-weight: 900;
+  font-style: normal;
+}
+ 
+.lato-regular-italic {
+  font-family: "Lato", sans-serif;
+  font-weight: 400;
+  font-style: italic;
+}
+ 
+.lato-bold-italic {
+  font-family: "Lato", sans-serif;
+  font-weight: 700;
+  font-style: italic;
+}
+ 
+.lato-black-italic {
+  font-family: "Lato", sans-serif;
+  font-weight: 900;
+  font-style: italic;
+}
+ 
+ 
+/* --------------------------------------------------------------------------
+   Navbar
+   -------------------------------------------------------------------------- */
+ 
+/* Modify the background color */
+.navbar-custom {
+  background-color: rgb(6, 120, 169);
+}
+ 
+.navbar-custom .navbar-brand{
+  color: #fff;
+}
+.navbar-custom .navbar-text {
+  color: rgb(236, 253, 245);
+}
+ 
+.navbar-custom .navbar-nav .nav-link {
+  color: #fff;
+  text-align: right;
+}
+ 
+ 
+/*    Page background
+
+body {
+  background-color: rgb(194, 216, 226);
+}
+-------------- */
+ 
+ 
+/* -------------------   Footer and coloured blocks-------------- */
+ 
+.footer-custom {
+  background-color: rgb(6, 120, 169);
+  color: rgb(252, 255, 249);
+}
+ 
+.h-100-custom {
+  background-color: rgb(6, 120, 169);
+  color: rgb(252, 255, 249);
+}
+ 
+.bg-custom-green {
+  background-color: rgb(6, 120, 169);
+  color: #fff;
+}
+ 
+.bg-custom-light-blue {
+  background-color: rgb(194, 216, 226);
+  color: #212121;
+}
+ 
+ 
+/* -------------   List group (CV side navigation)--------------------------------- */
+ 
+.list-group-custom .list-group-item {
+  background-color: rgb(6, 120, 169);
+  color: #fff;
+}
+ 
+.list-group-custom .list-group-item:hover {
+  background-color: #0094C8;
+}
+ 
+.list-group-custom .list-group-item.active {
+  background-color: #006286;
+  border-color: #006286;
+}
+ 
+.cv-spy {
+  top: 20px;              /* gap from the top of the screen while sticking */
+  border-left: 2px solid #ddd;
+}
+ 
+.cv-spy .list-group-item {
+  color: #555;
+  padding: 6px 14px;
+  margin-left: -2px;
+  border-left: 2px solid transparent;
+}
+ 
+.cv-spy .list-group-item.active {   /* Bootstrap adds .active as you scroll */
+  color: #000;
+  font-weight: 700;
+  border-left-color: #000;
+}
+ 
+ 
+/* -------------   Buttons-------------------------- */
+ 
+.btn-custom {
+  background-color: rgb(6, 120, 169);
+  border-color: rgb(6, 120, 169);
+  color: #fff;
+}
+ 
+.btn-custom:hover,
+.btn-custom:focus {
+  background-color: rgb(5, 98, 69);
+  border-color: rgb(5, 98, 69);
+  color: #fff;
+}
+ 
+.btn-custom:active {
+  background-color: rgb(6, 120, 169);
+  border-color: rgb(6, 120, 169);
+}
+ 
+.btn-outline-dark-blue {
+  border-width: 1px;
+  border-color: rgb(6, 120, 169);
+  background-color: transparent;
+  color: #212121;
+}
+ 
+.btn-outline-dark-blue:hover {
+  background-color: rgb(6, 120, 169);
+  color: #fff;
+}
+ 
+.btn-outline-black {
+  border-width: 1px;
+  border-color: #212121;
+  background-color: rgb(194, 216, 226);
+  color: #212121;
+}
+ 
+.btn-outline-black:hover {
+  background-color: #212121;
+  color: #fff;
+}
+ 
+ html {
+  overflow-y: scroll;        /* always reserve space for the scrollbar */
+  
+}
+
+/* ----------------   Links--------- */
+ 
+/* ---------- Body links (inside <main>) ---------- */
+main a:link {
+  color: rgb(6, 120, 169);      
+}
+
+main a:visited {
+  color: rgb(4, 84, 118);        /* darker blue */
+}
+
+main a:hover {
+  color: #0094C8;                /* lighter blue on hover */
+}
+
+main a:active {
+  color: #006286;
+}
+
+/* ---------- Footer links ---------- */
+.footer-custom a:link {
+  color: #EDC500;     /* your current light green */
+}
+
+.footer-custom a:visited {
+  color: #EDC500;     /* paler green, readable on the blue footer */
+}
+
+.footer-custom a:hover {
+  color: #fdcf4c;                /* yellow on hover (same as your --color-highlight) */
+}
+
+.footer-custom a:active {
+  color: #fff;
+}
+/* ---------------   Font stuff--------------------------------- */
+ 
+h1 {
+  font-family: "Lato", system-ui, sans-serif;
+  font-size: 48px;
+}
+ 
+/* NOTE: the font-family lines below are missing a comma after "roboto", so
+   browsers ignore them. Left as-is so the page looks the same as before. */
+h2 {
+  font-family: "roboto", system-ui, sans-serif;
+  font-size: 30px;
+}
+ 
+p {
+  font-family: "roboto", system-ui, sans-serif;
+  font-size: 16px;
+}
+ 
+ul.a {
+  list-style-position: inside;
+}
+ 
+ 
+/* --------------------------------------------------------------------------
+   Layout helpers
+   -------------------------------------------------------------------------- */
+ 
+html {
+  scroll-behavior: smooth;   /* optional smooth jumping */
+}
+ 
+.displaycon {
+  display: flex;
+  align-items: center;       /* vertical */
+  justify-content: center;   /* horizontal */
+  text-align: center;        /* for multi-line text */
+  min-height: 75vh;
+}
+ 
+ 
