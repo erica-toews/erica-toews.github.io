@@ -1,29 +1,26 @@
 <!DOCTYPE html>
 <html lang="en">
 
- <head>
+<head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Erica Toews - Projects</title>
+    <title>Erica Toews - Contact</title>
 
-        <!-- Bootstrap CSS -->
+    <!-- Bootstrap CSS -->
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.0.0/dist/css/bootstrap.min.css" integrity="sha384-Gn5384xqQ1aoWXA+058RXPxPg6fy4IWvTNh0E263XmFcJlSAwiGgFAW/dAiS6JXm" crossorigin="anonymous">
 
-    <!-- Google Fonts -->
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
 
-
     <!-- Custom stylesheet -->
     <link rel="stylesheet" href="Assets/CSS/stylesheet.css">
-    
 </head>
 
 <body>
 
-    <!-- ===== This section is for the top navigation bar ===== -->
+    <!-- ===== Navigation ===== -->
     <nav class="navbar navbar-expand-lg navbar-light navbar-custom">
         <a class="navbar-brand">Erica Toews</a>
 
@@ -34,7 +31,7 @@
         <div class="collapse navbar-collapse" id="navbarSupportedContent">
             <ul class="navbar-nav mr-auto">
                 <li class="nav-item">
-                    <a class="nav-link" href="../ToewsCV/HomeLanding.html">Home</a>
+                    <a class="nav-link" href="../ToewsCV/Index.html">Home</a>
                 </li>
                 <li class="nav-item">
                     <a class="nav-link" href="../ToewsCV/CVPage.html">View My CV</a>
@@ -42,70 +39,70 @@
                 <li class="nav-item">
                     <a class="nav-link" href="../ToewsCV/Publications.html">Publications</a>
                 </li>
-                <li class="nav-item active">
-                    <a class="nav-link" href="../ToewsCV/MyProjects.html">My Projects <span class="sr-only">(current)</span></a>
-                </li>
                 <li class="nav-item">
-                    <a class="nav-link" href="../ToewsCV/ContactPage.html">Contact Me</a>
+                    <a class="nav-link" href="../ToewsCV/MyProjects.html">My Projects</a>
+                </li>
+                <li class="nav-item active">
+                    <a class="nav-link" href="../ToewsCV/ContactPage.html">Contact Me <span class="sr-only">(current)</span></a>
                 </li>
             </ul>
         </div>
     </nav>
-    <!-- ===== End top nav bar section ===== -->
-
 
     <!-- ===== Main content ===== -->
-    <main>
-        <div class="container py-4">
+    <main class="container">
+        <div class="container-fluid">
+            <div class="row">
 
-            <!-- Featured project banner -->
-            <div class="mb-4 overflow-hidden">
-                <div class="container-fluid py-0">
-                    <div class="row">
+                <!-- Intro text -->
+                <div class="col d-flex flex-column justify-content-center">
+                    <h1>Let's make progress together.</h1>
+                    <h3><i>Start the conversation by filling out the form - or reach me via...</i></h3>
+                      <div class="row text-center pt-3">
+                        <div class="col">
+                        <h5>Email</h5>
+                        <p>Erica.Toews@McGill.ca</p>
+                        </div>
+                        <div class="col">
+                        <h5>Phone</h5>
+                        <p>780-940-3365</p>
+                        </div>
+                        <div class="col">
+                        <h5>Socials</h5>
+                        <a href="#">LinkedIn</a>
+                        </div>
+                      </div>
+                </div>
 
-                        <!-- Intro -->
-                        <div class="col-7 text-center bg-custom-green p-5 d-flex flex-column justify-content-center align-items-center">
-                            <h1>Featured Projects</h1>
-                            <hr>
-                            <p>Learn about my projects. I work with tools like SQL, Excel and PowerBI to explore the stories behind the data.</p>
+                <!-- Contact form -->
+                <div class="col-md-6 py-5 my-1">
+                    <h2>Contact Me</h2>
+
+                        <form action="https://formspree.io/f/xvkroalo" method="POST" target="_top">
+
+                            <div class="form-group">
+                                <label for="email">Email address</label>
+                                <input type="email" class="form-control" id="email" name="email" required placeholder="name@example.com">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="name">Your Name</label>
+                                <input type="text" class="form-control" id="name" name="name"required placeholder="Jane Doe">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="message">Send me a message</label>
+                                <textarea class="form-control" id="message" name="message" rows="3" required></textarea>
+                            </div>
+
+                        <div class="text-right">
+                            <button class="btn btn-outline-dark-blue" type="submit">Submit</button>
                         </div>
 
-                        <!-- Featured project -->
-                        <div class="col p-5 bg-custom-light-blue">
-                            <img src="../ToewsCV/Assets/IMG/7229346.jpg" alt="A scenic photograph of a mountain landscape, with jagged grey mountains, a striking sky, and vibrant trees." class="img-thumbnail">
-                            <h2>Data Centres in Northern Alberta</h2>
-                            <h6>PowerBI</h6>
-                            <p>Research tracking the location of proposed data centres across Northern Alberta and personal health</p>
-                            <button class="btn btn-outline-black" type="button">See Project</button>
-                        </div>
-
-                    </div>
-                </div>
-            </div>
-
-            <!-- Other projects -->
-            <div class="row align-items-md-stretch">
-
-                <div class="col-md-6">
-                    <div class="h-100 p-5 bg-custom-light-blue">
-                        <h2>Research Funding in Quebec 2025-2026</h2>
-                        <h6>SQL, PowerBI</h6>
-                        <p>Major funding competitions across Quebec by organisation and institution</p>
-                        <button class="btn btn-outline-black" type="button">See Project</button>
-                    </div>
-                </div>
-
-                <div class="col-md-6">
-                    <div class="h-100 h-100-custom p-5 text-white">
-                        <h2>Global Vaccination Rates <br>1980-2025</h2>
-                        <h6>PowerBI</h6>
-                        <p>Custom dashboard tracking global vaccination rates</p>
-                        <button class="btn btn-outline-light" type="button">See Project</button>
-                    </div>
-                </div>
+                        </form>
+                                        </div>
 
             </div>
-
         </div>
     </main>
 
@@ -127,7 +124,7 @@
                         <div class="row">
                             <div class="col">
                                 <ul class="list-unstyled">
-                                    <li><a href="../ToewsCV/HomeLanding.html">Home</a></li>
+                                    <li><a href="../ToewsCV/Index.html">Home</a></li>
                                     <li><a href="../ToewsCV/CVPage.html">My CV</a></li>
                                     <li><a href="../ToewsCV/MyProjects.html">My Projects</a></li>
                                 </ul>
